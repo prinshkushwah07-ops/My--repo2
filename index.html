@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Vocabulary Builder</title>
+    <link rel="stylesheet" href="output.css">
+</head>
+<body class="bg-gray-100 min-h-screen flex flex-col items-center py-10">
+    <h1 class="text-4xl text-indigo-700 font-bold mb-6">WordWise AI</h1>
+<!-- Search Section -->
+
+    <div class="bg-white shadow-lg rounded-2xl p-6 w-full max-w-md">
+    <label for="wordInput" class="font-semibold block">Enter a word:</label>
+    <input type="text" 
+    placeholder="e.g.innovation" 
+    id="wordInput" 
+    class="border border-gray-400 rounded w-full p-2 mb-4" id="wordInput">
+    <button class="w-full bg-indigo-600 text-white px-3 py-2 rounded-2xl hover:bg-indigo-700" id="searchBtn">Search Meaning</button>
+    </div>
+
+    <!-- Result Section -->
+     <div class="bg-white shadow-lg rounded-2xl p-6 w-full max-w-md mt-8 hidden" id="resultBox">
+       <h2 class="text-2xl text-indigo-600 font-semibold mb-2" id="wordTitle"></h2>
+       <p class="text-gray-700 mb-2" id="wordMeaning"></p>
+       <p class="italic text-gray-500" id="wordExample">Lorem ipsum dolor sit amet consectetur adipisicing.</p>
+       <button class="bg-green-500 text-white py-2 px-4  rounded-2xl hover:bg-green-600 mt-4 " id="saveBtn">Save Word</button>
+     </div>
+
+     <!--Saved Word Section  -->
+     <div class="bg-white shadow-lg rounded-2xl p-6 w-full max-w-md mt-8" id="saveWords" >
+        <h2 class="text-xl text-indigo-600 font-semibold mb-2">My Word Bank</h2>
+        <ul class="list-disc list-inside text-gray-700" id="wordList">
+          
+        </ul>
+     </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
